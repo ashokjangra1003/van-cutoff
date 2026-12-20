@@ -1,0 +1,8 @@
+/van-cutoff
+/van-cutoff.exe
+*.test
+coverage.out
+.env*
+.DS_Store
+.idea/
+.vscode/
